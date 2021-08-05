@@ -1,15 +1,15 @@
-## Overview
+## Overview <!-- omit in toc -->
 
 This section entails:
 
 1. [`ica-add-access-token`](#ica-add-access-token)
    * Retrieves api-key from pass db
    * Requires project name and scope as input
-   * Writes the access token to `~/.ica-ica-lazy/tokens/tokens.json`
-    
+   * Writes the access token to `~/.ica-ica-lazy/tokens/tokens.json`  
+
 2. [`ica-show-tokens`](#ica-show-tokens)
-   * Provide a summary of the tokens (and when they're due to expire) in `$HOME/.ica-ica-lazy/tokens/tokens.json`
-    
+   * Provide a summary of the tokens (and when they're due to expire) in `$HOME/.ica-ica-lazy/tokens/tokens.json` 
+
 3. [`ica-context-switcher`](#ica-context-switcher)
    * Change contexts by updating the `ICA_ACCESS_TOKEN` env var to that of your project
    * Prerequisite to all of the `gds-*` commands in [Data Traversal][data_traversal]

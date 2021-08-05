@@ -1,14 +1,14 @@
-## Overview
+## Overview <!-- omit in toc -->
 
 This section entails:
 
-1. Using `gds-ls` 
+1. Using [`gds-ls`](#gds-ls)
    * for traversing the gds file system
-2. Using `gds-find`
+2. Using [`gds-find`](#gds-find)
    * for finding files or directories recursively and through `*` globs i.e `*.json` 
-3. Using `gds-view` 
+3. Using [`gds-view`](#gds-view)
    * for observing files without downloading them
-4. Using `gds-task-view`
+4. Using [`gds-task-view`](#gds-task-view)
    * for viewing stderr / stdout of TES tasks without downloading them
     
 Before continuing please make sure you have run `ica-context-switcher` as described in [Context Handling][context_handling] in your current terminal

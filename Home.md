@@ -1,5 +1,5 @@
 ## Welcome!!
-Welcome to the ica-ica-lazy wiki!
+Welcome to the ica-ica-lazy wiki page.
 
 ## Getting started
 To get started, please click on the [Getting Started][getting_started] Tab

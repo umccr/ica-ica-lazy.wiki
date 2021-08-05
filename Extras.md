@@ -1,10 +1,9 @@
-## Overview
+## Overview <!-- omit in toc -->
 
 This section entails
 
-1. Illumination:
-   * For running the illumination docker image locally
-2. Work In Progress
+- [`ica-illumination`](#ica-illumination)
+- [Work In Progress](#work-in-progress)
     
 ### `ica-illumination`
 > auto-completion: :white_check_mark:

@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Getting Started](Getting_Started)
-- [Context Handling](Context_Handling)
-- [Downloading and Uploading directories](Syncing_Directories)
-- [Data Traversal](Data_Traversal)
-- [Extras](Extras)
+- Command Docs:
+  - [Context Handling](Context_Handling)
+  - [Data Traversal](Data_Traversal)
+  - [Downloading and Uploading directories](Syncing_Directories)
+  - [Extras](Extras)
