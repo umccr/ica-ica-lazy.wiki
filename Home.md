@@ -11,11 +11,11 @@ Command documentation have been split up into the four chapters below
 
 * [Token / project context handling][context_handling]
 * [Data Traversal][data_traversal]
-* [Downloading and uploading directories][syncing_directories]
+* [Downloading and Uploading directories][syncing_directories]
 * [Extras][extras]
 
-[getting_started]: Getting_Started.md
-[context_handling]: Context_Handling.md
-[data_traversal]: Data_Traversal.md
-[syncing_directories]: Syncing_Directories.md
-[extras]: Extras.md
+[getting_started]: Getting_Started
+[context_handling]: Context_Handling
+[data_traversal]: Data_Traversal
+[syncing_directories]: Syncing_Directories
+[extras]: Extras

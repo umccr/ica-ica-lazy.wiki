@@ -1,0 +1,6 @@
+- [Home](Home)
+- [Getting Started](Getting_Started)
+- [Context Handling](Context_Handling)
+- [Downloading and Uploading directories](Syncing_Directories)
+- [Data Traversal](Data_Traversal)
+- [Extras](Extras)
