@@ -29,7 +29,6 @@ in a given gds folder.  This function requires admin privileges in the source pr
   * ICA_ACCESS_TOKEN  
     * *You will need to first run `ica-context-switcher` to get this variable into your environment*
     
-
 **Extra info:**
 
 *  You can also use any of the aws s3 sync parameters to add to the command list, for example:
@@ -54,6 +53,8 @@ in a given gds folder.  This function requires admin privileges in the source pr
       * You may run `gds-sync-download` with the `--write-script-path` set to `run-download.sh`.  
       * You may then upload the `run-download.sh` script to the ec2 instance and launch the script from there.
     
+![command-gif](gifs/gds-sync-download.gif)
+
 ## `gds-sync-upload`
 > auto-completion: :white_check_mark:
 
