@@ -66,6 +66,13 @@ You **MUST** have first added the token to the secret file with `ica-add-access-
 
 ![command-gif](gifs/ica-context-switcher.gif)
 
+**Extra Info**
+
+#### Using `ica-context-switcher` in a script:
+
+`ica-context-switcher` is a function, NOT a script. That's how it's able to update your environment variable.  
+Whilst we can export a function in bash, there is no such concept for ZSH. This has some repercussions.  
+
 ### Next steps
 
 Head to the [Data Traversal][data_traversal] page to start navigating the gds file system with `gds-ls`, `gds-find` 
