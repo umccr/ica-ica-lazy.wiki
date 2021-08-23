@@ -32,6 +32,8 @@ Run ls on a GDS file system as if it were your local system.
   * ICA_ACCESS_TOKEN  
     * *You will need to first run `ica-context-switcher` to get this variable into your environment*
 
+![command-gif](gifs/gds-ls.gif)
+
 ### `gds-find`
 > auto-completion :white_check_mark:
 
@@ -53,6 +55,8 @@ Run ls on a GDS file system as if it were your local system.
   * ICA_BASE_URL
   * ICA_ACCESS_TOKEN  
     * *You will need to first run `ica-context-switcher` to get this variable into your environment*
+
+![command-gif](gifs/gds-find.gif)
 
 ### `gds-view`
 > auto-completion :white_check_mark:
@@ -80,6 +84,7 @@ Uses the links program (through docker) to visualise the file if `--to-stdout` o
   * BROWSER
     * Path to your firefox executable
     
+![command-gif](gifs/gds-view.gif)
 
 ### `gds-task-view`
 > auto-completion :white_check_mark:
@@ -108,6 +113,9 @@ Calls gds-view to view the file.
   * BROWSER
     * Path to your firefox executable
     
+
+:construction: Command example GIF coming soon
+
 ### Next steps
 
 Head to the [Syncing Directories][syncing_directories] page to start uploading and downloading directories through `gds-sync-upload` and `gds-sync-download` commands.  

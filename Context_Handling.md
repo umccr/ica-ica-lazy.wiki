@@ -36,6 +36,8 @@ Pleas make sure you've read the [Saving your api key][saving_your_api_key] secti
 **Environment vars:**
   * ICA_BASE_URL
 
+![command-gif](gifs/ica-add-access-token.gif)
+
 ### ica-show-tokens
 > Autocompletion: N/A
 
@@ -43,6 +45,8 @@ Show existing tokens in `tokens.json` with scopes and expiry
 
 **Options:**
  * --help: Show help page
+
+![command-gif](gifs/ica-show-tokens.gif)
 
 ### ica-context-switcher
 > Autocompletion: :white_check_mark:
@@ -59,6 +63,8 @@ You **MUST** have first added the token to the secret file with `ica-add-access-
 **Requirements**
   * curl
   * jq
+
+![command-gif](gifs/ica-context-switcher.gif)
 
 ### Next steps
 
