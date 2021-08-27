@@ -19,6 +19,12 @@ This will require you to have added the 'read-only' token to a given project wit
   * docker
   * jq
 
+**Environment Variables:**
+  * BROWSER
+
+![command-gif](gifs/ica-illumination.gif)
+
+
 ### Work In Progress
   * Workflow-only scope :construction:
     * Scope with no data-access, tokens can only read/write workflows and workflow versions

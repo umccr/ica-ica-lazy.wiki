@@ -4,4 +4,5 @@
   - [Context Handling](Context_Handling)
   - [Data Traversal](Data_Traversal)
   - [Downloading and Uploading directories](Syncing_Directories)
+  - [Workflow Handling](Workflow_Handling)
   - [Extras](Extras)

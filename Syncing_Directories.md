@@ -84,6 +84,6 @@ This function requires admin privileges in the destination project.
 
 ### Next Steps
 
-Head to the [Extras][extras] page for some more goodies! 
+Head to the [Workflow Handling][workflow_handling] page for some lazy scripts on handling workflows with ica.  
 
-[extras]: Extras 
+[workflow_handling]: Workflow_Handling.md
