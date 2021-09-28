@@ -22,7 +22,7 @@ Any other queries please contact the author of this repository, [Alexis Lucattin
 
 ## Credits
 
-* GIF coding examples shown in this repository is thanks to [ScreenToGif][screen_to_gif].
+* GIF coding examples shown in this repository are thanks to [ScreenToGif][screen_to_gif].
 * Autocompletions provided throughout this repository are thanks to [AppSpec AutoCompletion][appspec_autocompletion].
 
 [getting_started]: Getting_Started
