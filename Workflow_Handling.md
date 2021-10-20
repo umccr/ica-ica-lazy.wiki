@@ -4,6 +4,8 @@ This section entails:
 
 1. Using [`ica-check-cwl-inputs`](#ica-check-cwl-inputs)
    * For checking an input json before launching a workflow version run on ICA
+2. Using [`gds-blame`](#gds-blame)
+   * For linking a gds directory to an ica workflow run ID.
  
 ### `ica-check-cwl-inputs`
 > auto-completion: :white_check_mark:
@@ -35,6 +37,27 @@ Given the --ica-workflow-id and --ica-workflow-version-name, one can also make s
 * This script does NOT compare the object types between the inputs on ICA and those in the input json.  
 
 ![command-gif](gifs/ica-check-cwl-inputs.gif)
+
+### `gds-blame`
+> auto-completion: :white_check_mark:
+
+Determines which workflow run ids were responsible for the creation of a directory.  
+Will also present workflow run ids that have created subdirectories of the input parameter.  
+
+
+**Options:**
+    -g / --gds-path:  Required - Path to gds directory
+
+**Requirements:**
+  * jq     (v1.5+)
+  * python3 (v3.4+)
+  * curl
+
+**Environment:**
+  * ICA_BASE_URL
+  * ICA_ACCESS_TOKEN
+  
+![command-gif](gifs/gds_blame.gif)
 
 ### Next Steps
 
