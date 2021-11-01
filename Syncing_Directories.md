@@ -6,6 +6,11 @@ This section entails:
    * For syncing a gds folder with a local path
 2. Using [`gds-sync-upload`](#gds-sync-upload)
    * For syncing a local path with a gds folder
+3. Using [`gds-create-download-script`](#gds-create-download-script)
+   * Generate a bash script containing the presigned urls of files recursively under a directory.  
+   * The bash script can be copied to any server to download the gds files. 
+4. Using [`gds-migrate`](#gds-migrate)
+   * Copy data from one project context to another through a manifest list and TES task.  
  
 ### `gds-sync-download`
 > auto-completion: :white_check_mark:
@@ -117,6 +122,30 @@ executed on the ec2-instance (that does not have `ica` or `ica-ica-lazy` install
 
 ![command-gif](gifs/gds-create-download-script.gif)
 
+
+## `gds-migrate`
+> auto-completion: :white_check_mark:
+
+Copy data from one project to another.
+
+**Options:**  
+  * --src-path:          path to gds source directory
+  * --src-project:       name of the source project
+  * --dest-path:         path to gds dest directory
+  * --dest-project:      name of the destination project
+
+
+**Requirements:**
+  * jq
+  * python3  
+
+**Environment vars:**
+  * ICA_BASE_URL
+
+    
+**Extras:**  
+* You will need at least read-only permissions in the source project and have registered an access token with `ica-add-access-token`.  
+* You will need at least admin permissions in the destination project and have registered an access token with `ica-add-access-token`.  
 
 ### Next Steps
 
