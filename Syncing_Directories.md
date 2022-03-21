@@ -11,6 +11,8 @@ This section entails:
    * The bash script can be copied to any server to download the gds files. 
 4. Using [`gds-migrate`](#gds-migrate)
    * Copy data from one project context to another through a manifest list and TES task.  
+5. Using [`gds-migrate-v2`](#gds-migrate-v2)
+   * Copy data from one project context to another through a manifest list and TES task to a v2 project.  
  
 ### `gds-sync-download`
 > auto-completion: :white_check_mark:
