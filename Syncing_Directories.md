@@ -152,6 +152,9 @@ Copy data from one project to a project on v2.
   * Quote the entire value but there is no need to add quotes or backlashes around the asterisks.
 * --stream is most efficient when the output directory size out is expected to be much smaller than the input directory.
 
+![command-gif](gifs/gds-migrate.gif)
+
+
 ## `gds-migrate-v2`
 > auto-completion: :white_check_mark:
 
@@ -186,6 +189,9 @@ Copy data from one project to another.
 * rsync args are in comma separated values and should be just one string, i.e `--rsync-args "--include=*/,--include=*.fastq.gz,--exclude=*"`. 
   * Quote the entire value but there is no need to add quotes or backlashes around the asterisks.
 * `--stream` is most efficient when the output directory size out is expected to be much smaller than the input directory.
+
+![command-gif](gifs/gds-migrate-v2.gif)
+
 
 ### Next Steps
 
