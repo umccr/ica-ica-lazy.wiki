@@ -126,13 +126,15 @@ executed on the ec2-instance (that does not have `ica` or `ica-ica-lazy` install
 ## `gds-migrate`
 > auto-completion: :white_check_mark:
 
-Copy data from one project to another.
+Copy data from one project to a project on v2.
 
 **Options:**  
   * --src-path:          path to gds source directory
   * --src-project:       name of the source project
   * --dest-path:         path to gds dest directory
   * --dest-project:      name of the destination project
+  * --rsync-args:        List of rsync args
+  * --stream:            Stream the input files rather than download into the task
 
 
 **Requirements:**
@@ -146,6 +148,44 @@ Copy data from one project to another.
 **Extras:**  
 * You will need at least read-only permissions in the source project and have registered an access token with `ica-add-access-token`.  
 * You will need at least admin permissions in the destination project and have registered an access token with `ica-add-access-token`.  
+* rsync args are in comma separated values and should be just one string, i.e `--rsync-args "--include=*/,--include=*.fastq.gz,--exclude=*"`. 
+  * Quote the entire value but there is no need to add quotes or backlashes around the asterisks.
+* --stream is most efficient when the output directory size out is expected to be much smaller than the input directory.
+
+## `gds-migrate-v2`
+> auto-completion: :white_check_mark:
+
+Copy data from one project to another.
+
+**Options:**  
+  * --src-path:          path to gds source directory
+  * --src-project:       name of the source project
+  * --dest-path:         path to gds dest directory
+  * --dest-project:      name of the destination project
+  * --rsync-args:        List of rsync args
+  * --stream:            Stream the input files rather than download into the task
+
+
+**Requirements:**
+  * jq
+  * python3  
+
+**Environment vars:**
+  * ICA_BASE_URL
+  * ICAV2_BASE_URL (defaults to ica.illumina.com)
+  * ICAV2_ACCESS_TOKEN
+
+    
+**Extras:**  
+* You will need at least read-only permissions in the source project and have registered an access token with `ica-add-access-token`.  
+* You can use the following command to extract your access token from your `.icav2` directory:
+  ```
+  export ICAV2_ACCESS_TOKEN="$(yq eval '.access-token' ~/.icav2/.session.ica.yaml)"
+  ```
+* You must have write access to the v2 destination project.
+* rsync args are in comma separated values and should be just one string, i.e `--rsync-args "--include=*/,--include=*.fastq.gz,--exclude=*"`. 
+  * Quote the entire value but there is no need to add quotes or backlashes around the asterisks.
+* `--stream` is most efficient when the output directory size out is expected to be much smaller than the input directory.
 
 ### Next Steps
 
