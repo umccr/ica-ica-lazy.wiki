@@ -128,7 +128,9 @@ executed on the ec2-instance (that does not have `ica` or `ica-ica-lazy` install
 ## `gds-migrate`
 > auto-completion: :white_check_mark:
 
-Copy data from one project to a project on v2.
+Copy data from one project to another project.  
+
+> You can also use this command to copy data within a project.  
 
 **Options:**  
   * --src-path:          path to gds source directory
@@ -153,6 +155,7 @@ Copy data from one project to a project on v2.
 * rsync args are in comma separated values and should be just one string, i.e `--rsync-args "--include=*/,--include=*.fastq.gz,--exclude=*"`. 
   * Quote the entire value but there is no need to add quotes or backlashes around the asterisks.
 * --stream is most efficient when the output directory size out is expected to be much smaller than the input directory.
+* Within a project, you may choose to use this command over `ica folders copy` as gds-migrate has the added benefit of selecting certain files with the --rsync-args command
 
 ![command-gif](gifs/gds-migrate.gif)
 
@@ -160,7 +163,7 @@ Copy data from one project to a project on v2.
 ## `gds-migrate-v2`
 > auto-completion: :white_check_mark:
 
-Copy data from one project to another.
+Copy data from a project on v1 to a project on v2.
 
 **Options:**  
   * --src-path:          path to gds source directory
