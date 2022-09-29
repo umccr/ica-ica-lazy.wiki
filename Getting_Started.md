@@ -146,33 +146,6 @@ A project can be configured to allow users of a given workgroup to have 'read-on
 
 A user's privilege in a given project context will be the union of their workgroups privileges for that project.
 
-
-## Getting started with GPG and Pass
-> You may skip this step if you have installed gpg and pass
-
-### Creating a gpg key
-In order to safely store an API-key, we will need to create a gpg key so we can create a pass database.
-
-Please see [this link][gpg_key_tutorial] for a guide to creating a gpg key
-
-Please run the code below to confirm your gpg key has been created correctly. 
-```bash
-gpg --list-secret-keys
-```
-
-Note the following output:
-* Your GPG ID (the long hexadecimal string)
-* The word 'ultimate' preceding your name and email address:
-  * If you do NOT see the word ultimate, you will need to update the 'trust' level of your gpg key.  
-
-### Installing and initialising pass
-Now you have a trusted gpg key, you can create a password database through [pass][password_store].  
-Install pass with either `brew` MacOS users, or `apt` linux / wsl users.  
-
-Run `pass init <your GPG ID>`
-
-Congrats! You've set up your password database!!
-
 ## Getting started with ica api keys
 
 ### Creating an api-key
@@ -194,6 +167,59 @@ Do NOT close the browser until reading the next section
 > privileges for a given project. We are hoping this changes in a future release but for simplicity will just use one
 > api-key for all projects for now
 
+When generating a token for a project context, ica-ica-lazy will need to retrieve your API key.
+
+The recommended option is to use [pass][password_store] with the tutorial below
+
+However, this is no longer necessary. When you install ica-ica-lazy for the first time, it will create a file under
+`$HOME/.ica-ica-lazy/get_api_key.sh`. This script, when executed, must print the api-key to stdout. 
+By default, the contents of this script are:
+```shell
+#!/usr/bin/env bash
+pass "/ica/api-keys/default-api-key"
+```
+
+But you could also just have
+
+```shell
+#!/usr/bin/env bash
+echo 'insert-api-key-here'
+```
+
+OR something like
+
+```shell
+#!/usr/bin/env bash
+cat "$HOME/.secret-ica-api-key-location.txt"
+```
+
+But I would recommend pass for security reasons. See tutorial below.
+
+#### Getting started with GPG and Pass
+> You may skip this step if you have installed gpg and pass
+
+##### Creating a gpg key
+In order to safely store an API-key, we will need to create a gpg key so we can create a pass database.
+
+Please see [this link][gpg_key_tutorial] for a guide to creating a gpg key
+
+Please run the code below to confirm your gpg key has been created correctly. 
+```bash
+gpg --list-secret-keys
+```
+
+Note the following output:
+* Your GPG ID (the long hexadecimal string)
+* The word 'ultimate' preceding your name and email address:
+  * If you do NOT see the word ultimate, you will need to update the 'trust' level of your gpg key.  
+
+##### Installing and initialising pass
+Now you have a trusted gpg key, you can create a password database through [pass][password_store].  
+Install pass with either `brew` MacOS users, or `apt` linux / wsl users.  
+
+Run `pass init <your GPG ID>`
+
+Congrats! You've set up your password database!!
 
 Use [pass][password_store] to store your api-keys under the following hierarchy -> this needs to be done in order to 
 use the [context handling][context_handling] chapter - which is necessary before all other chapters.  
