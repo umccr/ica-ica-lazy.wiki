@@ -42,6 +42,8 @@ Generates a md5sum with `.md5sum` prefix adjacent to a GDS file
 GIF :construction:
 
 ### Work In Progress
+  * ica-show-directory-as-diskmap
+  * ica-describe-workflow-task-runs
   * Workflow-only scope :construction:
     * Scope with no data-access, tokens can only read/write workflows and workflow versions
 
