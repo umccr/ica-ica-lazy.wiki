@@ -3,6 +3,7 @@
 This section entails
 
 - [`ica-illumination`](#ica-illumination)
+- [`ica-make-md5sum`](#ica-make-md5sum)
 - [Work In Progress](#work-in-progress)
     
 ### `ica-illumination`
@@ -22,14 +23,28 @@ This will require you to have added the 'read-only' token to a given project wit
 **Environment Variables:**
   * BROWSER
 
-![command-gif](gifs/ica-illumination.gif)
+### `ica-make-md5sum`
+> auto-completion: :white_check_mark:
 
+Generates a md5sum with `.md5sum` prefix adjacent to a GDS file
+
+**Options:**
+  * --gds-path
+  * --log-path
+
+**Requirements:**
+  * curl
+  * jq
+
+**Environment Variables:**
+  * ICA_ACCESS_TOKEN
+
+GIF :construction:
 
 ### Work In Progress
   * Workflow-only scope :construction:
     * Scope with no data-access, tokens can only read/write workflows and workflow versions
-  * Token expiry warning :construction:
-    * Throws warning when user switches to a token nearing expiry and option to update
+
 
 
 [illumination]: https://github.com/umccr/illumination
