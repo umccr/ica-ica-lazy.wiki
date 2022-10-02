@@ -59,6 +59,28 @@ Will also present workflow run ids that have created subdirectories of the input
   
 ![command-gif](gifs/gds_blame.gif)
 
+### `ica-get-tasks-from-workflow-history`
+> auto-completion: :white_check_mark:
+
+Collect the list of task run ids from a workflow run
+
+```bash
+$ ica-get-tasks-from-workflow-history --ica-workflow-run-id "wfr.484559e0c6354063910321830951293f"
+```
+
+**Options:**
+  -w / --ica-workflow-run-id: The ICA workflow run ID you would like to find all the tasks from
+
+**Requirements:**
+  * curl
+  * jq
+
+**Enrionment variables:**
+  * ICA_BASE_URL
+  * ICA_ACCESS_TOKEN
+
+![command-gif]() :construction:
+
 ### Next Steps
 
 Head to the [Extras][extras] page for some more goodies! 
