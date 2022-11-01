@@ -276,7 +276,7 @@ you may be prompted to update your existing shell or auto-completion.
 Head to the [Context Handling][context_handling] page to start storing tokens for each of your projects on ICA.
 
 
-[ica_binary_download]: https://sapac.support.illumina.com/downloads/illumina-connected-analytics-cli-v1-0.html
+[ica_binary_download]: https://illumina.gitbook.io/ica-v1/command-line-interface/cli-releasehistory
 [illumina_account_creation]: https://login.illumina.com/platform-services-manager/#/
 [releases_page]: https://github.com/umccr/ica-ica-lazy/releases
 [ica_landing_page]: https://umccr.login.illumina.com/#/home
