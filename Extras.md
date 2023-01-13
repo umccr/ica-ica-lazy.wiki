@@ -7,6 +7,7 @@ This section entails
 - [gds-diskusage](#gds-diskusage)
 - [`ica-get-tasks-from-workflow-history`](#ica-get-tasks-from-workflow-history)
 - [`ica-fastq-gzip-to-ora`](#ica-fastq-gzip-to-ora)
+- [`ica-get-task-pod-metrics`](#ica-get-task-pod-metrics)
     
 ### `ica-illumination`
 > auto-completion: :white_check_mark:
@@ -89,6 +90,34 @@ Given an input directory of fastqs that is an output directory of a bclconvert r
   * --output-path
   * --ora-reference-path
   * --compression-type
+
+**Requirements:**
+  * curl
+  * jq
+  * python3
+
+**Environment Variables:**
+  * ICA_BASE_URL
+  * ICA_ACCESS_TOKEN
+
+
+### `ica-get-task-pod-metrics`
+
+> auto-completion: :white_check_mark:
+
+Given a task id as input collect the max and average cpu / memory usage of that task
+
+**Options:**
+  * --ica-task-run-id
+
+**Requirements:**
+  * curl
+  * jq
+  * python3
+
+**Environment Variables:**
+  * ICA_BASE_URL
+  * ICA_ACCESS_TOKEN
 
 
 [illumination]: https://github.com/umccr/illumination
