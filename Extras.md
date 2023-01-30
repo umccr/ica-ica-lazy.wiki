@@ -120,4 +120,26 @@ Given a task id as input collect the max and average cpu / memory usage of that 
   * ICA_ACCESS_TOKEN
 
 
+### `ica-plot-tasks-pod-metrics`
+
+> auto-completion: :white_check_mark:
+
+Given a task id as input collect the max and average cpu / memory usage of that task
+
+**Options:**
+  * --ica-tasks-list
+  * --output-prefix 
+  * --title-prefix
+
+**Requirements:**
+  * curl
+  * jq
+  * python3
+
+**Environment Variables:**
+  * ICA_BASE_URL
+  * ICA_ACCESS_TOKEN
+
+
+
 [illumination]: https://github.com/umccr/illumination
