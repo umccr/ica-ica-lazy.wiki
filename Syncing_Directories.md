@@ -13,6 +13,8 @@ This section entails:
    * Copy data from one project context to another through a manifest list and TES task.  
 5. Using [`gds-migrate-v2`](#gds-migrate-v2)
    * Copy data from one project context to another through a manifest list and TES task to a v2 project.  
+6. Using [`gds-migrate-to-aws`](#gds-migrate-to-aws)
+   * Copy data from gds to your aws account
  
 ### `gds-sync-download`
 > auto-completion: :white_check_mark:
@@ -197,6 +199,46 @@ Copy data from a project on v1 to a project on v2.
 
 ![command-gif](gifs/gds-migrate-v2.gif)
 
+### gds-migrate-to-aws --help
+
+> autocompletion ✅ 
+
+
+Options:
+  * --gds-path:          path to gds source directory
+  * --s3-path:           path to gds dest directory
+  * --stream:            Use stream mode for inputs, download is default
+  ...                  Additional arguments are parsed to s3-sync
+
+
+Requirements:
+  * aws
+  * aws-sso-creds
+  * jq     (v1.5+)
+  * python3 (v3.4+)
+
+Environment:
+  * ICA_BASE_URL
+  * ICA_ACCESS_TOKEN
+  * AWS_PROFILE
+  * AWS_REGION
+
+Extras:
+  *  You can also use any of the aws s3 sync parameters to add to the command list, for example
+     gds-migrate-to-aws --gds-path gds://volume-name/path-to-folder/ --s3-path s3://temp-bucket/folder/ --exclude='*' --include='*.fastq.gz'
+     will download only fastq files from that gds folder.
+
+     Unlike rsync, trailing slashes on the --gds-path and --s3-path do not matter. One can assume that
+     a trailing slash exists on both parameters. This means that the contents inside the --gds-path parameter are
+     downloaded to the contents inside --s3-path
+
+     You should use the --stream option if the output will be relatively small compared to the input.
+     aws-sso-creds can be downloaded from the releases page at https://github.com/jaxxstorm/aws-sso-creds
+
+     A token with at least read-only scope must be registered for the source path.
+
+Example:
+  gds-migrate-to-aws --gds-path gds://volume-name/path-to-folder/ --s3-path s3://temp-bucket/folder/ --exclude='*' --include='*.fastq.gz'
 
 ### Next Steps
 
